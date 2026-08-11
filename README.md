@@ -1,4 +1,4 @@
-# 🏦 FinPluse: Enterprise Customer Analytics & Decision Platform
+# 🏦 FinPulse: Enterprise Customer Analytics & Decision Platform
 
 > An end-to-end Deep Learning & Decision-Support platform for retail banking to forecast customer attrition risk (Classification), estimate customer valuation (Regression), and automate targeted retention strategies.
 
